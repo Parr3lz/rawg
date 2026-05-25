@@ -1,0 +1,14 @@
+.error {
+  margin: 24px 0;
+  padding: 16px;
+  color: #b91c1c;
+  background: rgba(185, 28, 28, 0.08);
+  border-radius: 8px;
+}
+
+@media (prefers-color-scheme: dark) {
+  .error {
+    color: #fca5a5;
+    background: rgba(248, 113, 113, 0.12);
+  }
+}

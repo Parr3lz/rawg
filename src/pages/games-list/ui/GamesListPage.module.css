@@ -1,0 +1,9 @@
+.page {
+  flex: 1;
+  text-align: left;
+}
+
+.title {
+  margin: 24px 24px 8px;
+  font-size: 32px;
+}
